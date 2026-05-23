@@ -1,0 +1,33 @@
+{
+  "name": "buzzstromemedia",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "content-engine": "node free-content-engine.js --quick --overwrite",
+    "content-engine:append": "node free-content-engine.js --days=2 --per-category=20 --max-total=120 --max-rewrite=50 --append --no-archive",
+    "content-engine:bulk": "node free-content-engine.js --days=2 --per-category=20 --max-total=120 --max-rewrite=150 --append --no-archive",
+    "content-engine:500": "node free-content-engine.js --days=2 --per-category=20 --max-total=500 --max-rewrite=200 --append --no-archive"
+  },
+  "dependencies": {
+    "@google/generative-ai": "^0.24.1",
+    "axios": "^1.16.1",
+    "next": "^15.3.3",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0"
+  },
+  "devDependencies": {
+    "@eslint/eslintrc": "^3.3.1",
+    "@tailwindcss/postcss": "^4.1.8",
+    "@types/node": "^22.15.21",
+    "@types/react": "^19.1.6",
+    "@types/react-dom": "^19.1.5",
+    "eslint": "^9.27.0",
+    "eslint-config-next": "^15.3.3",
+    "tailwindcss": "^4.1.8",
+    "typescript": "^5.8.3"
+  }
+}
